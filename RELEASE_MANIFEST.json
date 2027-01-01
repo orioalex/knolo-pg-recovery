@@ -1,0 +1,30 @@
+{
+  "status": "public release for Knolo Challenge #294",
+  "pin": "sha256:e9cb290e279cfe2d4087d2a09b5de67d5cffe4e9736061fe3e124c240fff6da5",
+  "stateRoot": "sha256-fd3d75f4c8f7840da83402132917c8fd708722210e929d5d37782215b3a6988c",
+  "files": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "README.md": "fd74079273967208df477ea0f9cf68504ad77d1ec26023026995c1d70dde4fdf",
+    "audit_planner.py": "69f5209d300ed37be913c0276c4459420dda67d182dbda2042586c52177f6305",
+    "build_verify.sh": "3a823c6d61752dce0ad36840e21fdb59cb2c483d0d70f3e9af8ad3a955ce4b50",
+    "pack-src/pg-recovery/SKILL.md": "0c42b1e9603c4746b23f2a28bb4192ebd6f013797611dae7ccc71e7e58ad9f78",
+    "planner-audit-v1.json": "5703c5d658cb451e52c9be6a35e922d8eb50191afda0dcd565399c71b2d9d891",
+    "query_mcp.py": "b6930c86d6a6ff63b43bfd9a74d10c43b5ba6f589390af6fc283bf69921a90bc",
+    "recovery.py": "9abef37f894f0e669df7cc1c0e7497018e1ea03daf2660c1af664e6b3c29d9d3",
+    "run-v2/proof/image-verify.json": "a4fadbda0acda409fc9ae00e072a7946063de1fe912f1376ee0aacc073112ce8",
+    "run-v2/proof/qr_1adb51c200944048bc905dac.cite.json": "95ab91606a78e35620895fd0e36b897234e3dc5c0ae64b3d9565984444e2d1c0",
+    "run-v2/proof/qr_1adb51c200944048bc905dac.receipt.json": "d46328e631476ab00f57e59c34e23cb7b9da18b0dd5d604e8505bc1927ade4d2",
+    "run-v2/proof/qr_1adb51c200944048bc905dac.verify.json": "c055c0c5ebfc0fa8486c46cd1a13609372edacbb35559509991d566d8cdd2755",
+    "run-v2/proof/qr_4c3689db3e714fbaaed9b84d.cite.json": "77089ca89e43016981fbc113137257170113df2156338cd43e888a5e485d8c05",
+    "run-v2/proof/qr_4c3689db3e714fbaaed9b84d.receipt.json": "c0be3d3f0016b6576e704eb27506f1313521a729a357716b34a27bd1e0a548a0",
+    "run-v2/proof/qr_4c3689db3e714fbaaed9b84d.verify.json": "f97169587a4bf7a7bda538140419c878eec1377e6ce78f1d00de3804db1a30ab",
+    "run-v2/proof/qr_b7181012437346a7a5715a8a.cite.json": "0e2cf5404bc198a63b8eedae599bcf37b0830cda7a54e2c4710ef84ddda5abbb",
+    "run-v2/proof/qr_b7181012437346a7a5715a8a.receipt.json": "ed65b5b9685e493db832b258712c2dbe861d4365cd92343ea10fec0985c0946c",
+    "run-v2/proof/qr_b7181012437346a7a5715a8a.verify.json": "19e93de891c843ddb8a149fed48fee5a7b682cfdd710358064541e918797ecb2",
+    "run-v2/receiver/image/policy.json": "5193117425ca38a311831e83f98671c260bea6b1746d52b5fc6aa2d8b658ffd9",
+    "run-v2/receiver/image/skills.v5": "e9cb290e279cfe2d4087d2a09b5de67d5cffe4e9736061fe3e124c240fff6da5",
+    "test_recovery.py": "68dad753dfd951df89c5f76ad14e3f9e28ae02b4a0d253cc5bd7c30ecbb8c4c8",
+    "tools/package-lock.json": "64ac2440815eb017cc11ab7e9674c6a453779ff7d97173ab73965b12731ac7b4",
+    "tools/package.json": "62bca6d1ce1ba4f7f6e0e29ee4689481932a46505c6dbcea5feed41027caa952"
+  }
+}

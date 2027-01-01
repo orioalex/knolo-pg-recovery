@@ -1,0 +1,1 @@
+{"name":"pg-recovery-pack-tools","private":true,"dependencies":{"@knolo/cli":"6.2.14","@knolo/box":"0.1.4","@knolo/mcp":"0.2.7"}}
